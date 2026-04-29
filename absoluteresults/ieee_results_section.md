@@ -1,0 +1,7 @@
+### IV. Performance Evaluation
+
+To evaluate the proposed Multi-Agent Reinforcement Learning (MARL) DDoS mitigation framework, we conducted a comprehensive 30-run evaluation using traffic traces derived from the CIC-DDoS2019 dataset. The system was tested under three representative operational scenarios: (i) Benign traffic, (ii) Attack Peak (high-intensity volumetric flood reaching approximately 166k PPS), and (iii) Balanced Shift (gradual, low-intensity mixed traffic). Performance was benchmarked against a static L1 firewall and an L2 rule-based heuristic baseline.
+
+Table~\ref{tab:main_results} presents the mean and standard deviation of key metrics across all scenarios. In the Attack Peak scenario, both the static and heuristic baselines failed catastrophically, reaching near 99% CPU load with over 148 overload events on average. In contrast, the proposed MARL framework maintained system stability with only 0.9 overloads on average while reducing load to 60.8% and achieving 95.8% mitigation of malicious traffic. Importantly, this was accomplished without any measurable degradation in benign goodput (100.0%).
+
+The Balanced Shift scenario reveals the conservative nature of the learned policy. While mitigation remains low (0.5%), the framework preserves near-perfect benign goodput (99.1%) and zero overloads, avoiding the collateral damage observed in the heuristic baseline (goodput dropped to 88.1%).

@@ -1,0 +1,23 @@
+MARL FINAL PERFORMANCE MATRIX
+========================================
+[BENIGN]
+  Mitigation:  0.00%
+  Goodput:     100.00%
+  Overloads:   0.0
+  Selectivity: 0.00
+  Respond Str: 0.00
+--------------------
+[ATTACK PEAK]
+  Mitigation:  95.80%
+  Goodput:     100.00%
+  Overloads:   0.9
+  Selectivity: 9575.70
+  Respond Str: 2.27
+--------------------
+[BALANCED SHIFT]
+  Mitigation:  0.50%
+  Goodput:     99.10%
+  Overloads:   0.0
+  Selectivity: 0.60
+  Respond Str: 0.00
+--------------------
